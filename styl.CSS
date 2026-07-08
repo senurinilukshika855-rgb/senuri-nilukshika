@@ -1,0 +1,91 @@
+<*{ 
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family:Arial,sans-serif;
+}
+body{ 
+	background:#f4f4f4;
+
+}
+ /*navigation*/
+ nav{
+     position:fixed; 
+     width:100%;
+     display:flex;
+     justify-content:space-between;
+     aling-items:center;
+     podding:18px 60px;
+     background:rgba;(0,0,0,65):
+     z-index:100;
+}
+  .logo{
+       color:#fff;
+       font-size:24px; 
+       font-weight:bolo;
+
+}
+   nav ul{
+   	    display:flex;
+   	    list-style:none;
+
+}
+   nav ul li{
+   	    color:#fff;
+   	    text-decoration:none;
+   	    transition:.3s;
+
+}
+   nav ul li a:hover{
+   	   color:#00d4ff;
+
+}
+
+   .hero{
+   	height:100vh:;
+   	background:url(............)
+   	center/cover no-repeat:;
+   	display:flex:;
+   	justify-content:center;
+   	aling-items:center;
+   	.overlay{
+   		background:rgba(0, 0, 0,.45);
+   		padding:40px;
+   		border-radius:10px;
+   		text-align:center;
+   		color:white;
+
+}
+   	.overlay h1{
+   		font-size:60px;
+
+}
+   	.overlay p{
+   		margin-top:15px;
+   		font-size: 20px;
+
+}
+/*separator*/
+.separater{
+	height:80px 10%;
+	backgroud:linear-gradient(135dag,#00d4ff,#6c63ff);
+    clip-path: polygon(0 0,100% 40%,100% 100%,0 60%);
+
+}
+
+/*content*/
+.content:{;
+    padding:80px 10%;
+    background:white;
+    twxt-align:center;
+}
+
+.content h2{
+    margin-bottom:20px;
+    colour:#333;
+}
+.content P{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    colour:#555;
